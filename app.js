@@ -8,8 +8,8 @@ form.addEventListener("submit", async (e) => {
     const city = cityName.value.trim();
     if (!city) return;
 
-    const apiKey = "b1650d59dfd4f474df4d4e2b7afaae9e";
-    const url = `https://api.openweathermap.org/data/3.0/onecall/timemachine?lat={lat}&lon={lon}&dt={time}&appid={API key}`;
+    const apiKey = "b1650d59dfd4f474df4d4e2b7afaae9e ";
+    const url = `https://api.openweathermap.org/data/3.0/onecall/timemachine?lat={lat}&lon={lon}&dt={time}&appid={b1650d59dfd4f474df4d4e2b7afaae9e }`;
 
     try {
         const response = await fetch(url);
